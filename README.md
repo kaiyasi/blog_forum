@@ -39,3 +39,5 @@ You can deploy your new Waline project with a single command from your terminal 
 ```shell
 vercel
 ```
+
+See [LICENSING.md](LICENSING.md) for the license and its scope.
